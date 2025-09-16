@@ -1,2 +1,2 @@
-# hackathon_sap_2025
-Hackathon
+# ByteMe
+Repository for all ByteMe bloopers

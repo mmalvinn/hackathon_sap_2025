@@ -1,0 +1,121 @@
+body {
+  margin: 0;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: #f5f5f5;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-top: 80px; 
+}
+
+#chatroom {
+  width: 90vw;
+  max-width: 70vw;
+  height: 100vh;
+  max-height: 70vh;
+  background: #f8f9fa;
+  border-radius: 14px;
+  padding: 20px 14px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  box-sizing: border-box;
+  margin-bottom: 100px; 
+}
+
+.message {
+  display: inline-block;
+  padding: 12px 18px;
+  font-size: 1.05em;
+  word-break: break-word;
+  max-width: 70%;
+  border-radius: 12px;
+  box-shadow: 0 1px 6px rgba(0,0,0,0.09);
+}
+
+.message.input {
+  align-self: flex-start;
+  background: #e3f2fd;
+  color: #1565c0;
+  border: 2px solid #1565c0;
+  border-radius: 12px 12px 12px 4px;
+}
+
+.message.output {
+  align-self: flex-end;
+  background: #fff3e0;
+  color: #ef6c00;
+  border: 2px solid #ef6c00;
+  border-radius: 12px 12px 4px 12px;
+}
+
+.message .date {
+  display: block;
+  font-size: 0.8em;
+  color: #888;
+  margin-top: 6px;
+  text-align: right;
+}
+
+.input-row {
+  display: flex;
+  width: 100%;
+  gap: 10px;
+}
+
+#chatForm input[type="text"] {
+  flex: 1;
+  padding: 10px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  box-sizing: border-box;
+}
+
+#chatForm button[type="submit"] {
+  font-size: 1rem;
+  width: fit-content;
+  height: 50px;
+  border-radius: 15px;
+  border: none;
+  background: #007bff;
+  color: #fff;
+  font-size: 2em;
+  cursor: pointer;
+  padding: 10px 16px;
+}
+
+
+@media (max-width: 600px) {
+  #chatroom {
+    width: 95vw;
+    height: 50vh;
+    padding: 10px;
+  }
+
+  #chatForm {
+    width: 95vw;
+    padding: 10px 8px;
+  }
+
+  #chatForm input[type="text"] {
+    padding: 8px;
+  }
+
+  #chatForm button[type="submit"] {
+    width: 40px;
+    height: 40px;
+    font-size: 1.5em;
+  }
+
+  .message.input, .message.output {
+    max-width: 90%;
+    padding: 10px 12px;
+    font-size: 1em;
+  }
+
+  #siteHeader {
+    font-size: 1.2em;
+    padding: 15px 0;
+  }
+}
